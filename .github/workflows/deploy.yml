@@ -19,7 +19,7 @@ permissions:
   packages: write
 
 concurrency:
-  group: deploy-sre-slo-forge-${{ inputs.target || 'ecs' }}
+  group: deploy-slo-forge-${{ inputs.target || 'ecs' }}
   cancel-in-progress: false
 
 env:

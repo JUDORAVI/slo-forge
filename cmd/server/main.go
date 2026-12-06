@@ -12,7 +12,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/JUDORAVI/sre-slo-forge/internal/app"
+	"github.com/JUDORAVI/slo-forge/internal/app"
 )
 
 func main() {

@@ -1,3 +1,3 @@
-module github.com/JUDORAVI/sre-slo-forge
+module github.com/JUDORAVI/slo-forge
 
 go 1.22
