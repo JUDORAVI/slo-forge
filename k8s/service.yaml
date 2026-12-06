@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: slo-forge
+  namespace: slo-forge
+  labels:
+    app.kubernetes.io/name: slo-forge
+spec:
+  selector:
+    app.kubernetes.io/name: slo-forge
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

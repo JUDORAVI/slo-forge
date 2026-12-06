@@ -1,0 +1,23 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: slo-forge
+  namespace: slo-forge
+  annotations:
+    nginx.ingress.kubernetes.io/ssl-redirect: "true"
+spec:
+  ingressClassName: nginx
+  rules:
+    - host: slo-forge.example.com
+      http:
+        paths:
+          - path: /
+            pathType: Prefix
+            backend:
+              service:
+                name: slo-forge
+                port:
+                  name: http
+  tls:
+    - hosts: [slo-forge.example.com]
+      secretName: slo-forge-tls
